@@ -1,96 +1,33 @@
-<div align="center">
-<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
-<h1>Ansh Vishwakarma</h1>
-<p><b>Frontend or full-stack engineer</b></p>
-<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=TypeScript%20%C2%B7%20Python%20%C2%B7%20JavaScript%20%C2%B7%20CSS" alt="" /></a></p>
-<p><img src="https://img.shields.io/badge/Location-Jabalpur-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Jabalpur" /></p>
-<p><a href="https://github.com/ansh-vishwakarma26"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=ansh-vishwakarma26&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/ansh-vishwakarma26?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/ansh-vishwakarma26?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
-</div>
+<p>
+  <a href="https://github.com/ansh-vishwakarma26">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259918716%3Fu%3Dcafee435c727192b8ab7cb0d06ec362da7f11186%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F259918716%3Fu%3Dcafee435c727192b8ab7cb0d06ec362da7f11186%26v%3D4&amp;mode=light" alt="ansh-vishwakarma26 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-## About
+<p>
+  <a href="https://github.com/ansh-vishwakarma26"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@ansh-vishwakarma26" height="32"></picture></a>
+  <a href="https://github.com/Ansh-vishwakarma26/CravSave-Food-application"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=CravSave-Food-application&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=CravSave-Food-application&amp;mode=light" alt="CravSave-Food-application" height="32"></picture></a>
+  <a href="https://github.com/ansh-vishwakarma26?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<table>
-<tbody>
-<tr><td align="left"><b>Based in</b></td><td align="left">Jabalpur</td></tr>
-<tr><td align="left"><b>Core stack</b></td><td align="left">TypeScript · Python · JavaScript · CSS · HTML</td></tr>
-<tr><td align="left"><b>On GitHub</b></td><td align="left">5 repositories · 0 stars · 101 contributions this year</td></tr>
-</tbody>
-</table>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-## Featured projects
+<p>
+  <a href="https://github.com/Ansh-vishwakarma26/CravSave-Food-application"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=0&amp;r=CravSave-Food-application&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=0&amp;r=CravSave-Food-application&amp;mode=light" alt="CravSave-Food-application" width="49%"></picture></a>&nbsp;<a href="https://github.com/Ansh-vishwakarma26/amazon-hackathon-entity-resolution"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=1&amp;r=amazon-hackathon-entity-resolution&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=1&amp;r=amazon-hackathon-entity-resolution&amp;mode=light" alt="amazon-hackathon-entity-resolution" width="49%"></picture></a>
+</p>
 
-### <a href="https://github.com/Ansh-vishwakarma26/CravSave-Food-application">CravSave-Food-application</a>
+<p>
+  <a href="https://github.com/Ansh-vishwakarma26/house-price-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=2&amp;r=house-price-prediction&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=2&amp;r=house-price-prediction&amp;mode=light" alt="house-price-prediction" width="49%"></picture></a>&nbsp;<a href="https://github.com/Ansh-vishwakarma26/aura-social-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=3&amp;r=aura-social-app&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;i=3&amp;r=aura-social-app&amp;mode=light" alt="aura-social-app" width="49%"></picture></a>
+</p>
 
-Cravings. Savings. — surplus food deals MVP
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Ansh-vishwakarma26/CravSave-Food-application">CravSave-Food-application</a></td></tr>
-</tbody>
-</table>
+<p>
+  <a href="https://github.com/ansh-vishwakarma26"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=ansh-vishwakarma26&amp;skin=blueprint-cad&amp;mode=light" alt="ansh-vishwakarma26's contribution space shooter" width="100%"></picture></a>
+</p>
 
-### <a href="https://github.com/Ansh-vishwakarma26/amazon-hackathon-entity-resolution">amazon-hackathon-entity-resolution</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Ansh-vishwakarma26/amazon-hackathon-entity-resolution">amazon-hackathon-entity-resolution</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://github.com/Ansh-vishwakarma26/house-price-prediction">house-price-prediction</a>
-
-Machine learning house price prediction application built with Python and Streamlit
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Ansh-vishwakarma26/house-price-prediction">house-price-prediction</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://github.com/Ansh-vishwakarma26/Ansh-vishwakarma26">Ansh-vishwakarma26</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Ansh-vishwakarma26/Ansh-vishwakarma26">Ansh-vishwakarma26</a></td></tr>
-</tbody>
-</table>
-
-## Skills
-
-### Languages
-
-<p><img src="https://skillicons.dev/icons?i=typescript,python,javascript&theme=dark&perline=12" alt="TypeScript, Python, JavaScript" /></p>
-
-### Frontend
-
-<p><img src="https://skillicons.dev/icons?i=css,html&theme=dark&perline=12" alt="CSS, HTML" /></p>
-
-## GitHub activity
-
-<table>
-<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
-<tbody>
-<tr><td align="right">101</td><td align="right">3 days</td><td align="right">4 days</td><td align="right">0</td><td align="right">5</td></tr>
-</tbody>
-</table>
-
-<sub>Top languages</sub><br />
-<b>TypeScript</b> 67% &nbsp;·&nbsp; <b>Python</b> 21% &nbsp;·&nbsp; <b>JavaScript</b> 11% &nbsp;·&nbsp; <b>CSS</b> 1%
-
-## Contact
-
-<a href="https://github.com/ansh-vishwakarma26">GitHub</a>
-
-<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
-
-<sub>Résumé README · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
