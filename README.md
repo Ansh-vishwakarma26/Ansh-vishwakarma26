@@ -65,7 +65,7 @@ Machine learning project focused on analyzing and predicting customer churn.
 
 ## 📜 Certifications & Learning
 
-- AWS Cloud Quest: Cloud Practitioner — AWS
+- AWS Certified Cloud Practitioner — AWS
 - CyberOps Associate — Cisco Networking Academy
 - Python Essentials — Cisco Networking Academy
 - Data Analytics Essentials — Cisco Networking Academy
@@ -73,11 +73,7 @@ Machine learning project focused on analyzing and predicting customer churn.
 
 ## 🌱 Currently Learning
 
-- SQL
-- Git & GitHub
-- Machine Learning
-- Applied AI
-- AWS Cloud
+- Solution Architect - AWS
 
 ## 📫 Connect With Me
 
