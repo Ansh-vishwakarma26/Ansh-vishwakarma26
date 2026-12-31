@@ -23,6 +23,6 @@ I enjoy building practical software, working with data, and improving existing s
 
 ## Skills
 
-Python, SQL, Git, NumPy, Pandas, scikit-learn, Streamlit, Docker, AWS cloud fundamentals.
+Python, Html, CSS, JavaScript, SQL, Github, Streamlit, AWS Cloud Practitioner Certified.
 
 Open to internships, entry-level opportunities and open-source collaboration.
