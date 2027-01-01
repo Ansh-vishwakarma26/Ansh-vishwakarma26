@@ -23,6 +23,6 @@ I enjoy building practical software, working with data, and improving existing s
 
 ## Skills
 
-Python, Html, CSS, JavaScript, SQL, Github, Streamlit, AWS Cloud Practitioner Certified.
+Python, Html, CSS, JavaScript, SQL, Github, Streamlit, AWS Certified Cloud Practitioner.
 
 Open to internships, entry-level opportunities and open-source collaboration.
